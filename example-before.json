@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "system": {
+    "platform": "linux",
+    "architecture": "x64",
+    "release": "6.8.0"
+  },
+  "tools": {
+    "node": "20.19.0",
+    "npm": "10.8.2",
+    "pnpm": null,
+    "yarn": null,
+    "bun": null,
+    "python": "3.12.2",
+    "uv": null,
+    "go": null,
+    "git": "2.43.0"
+  },
+  "lockfiles": {}
+}
